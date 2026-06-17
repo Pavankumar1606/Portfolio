@@ -593,8 +593,8 @@ const PROJECTS = [
       { v: "PCI", l: "Compliant" },
     ],
     stack: ["React.js", "Node.js", "Express", "MongoDB", "Stripe", "JWT"],
-    liveUrl: "https://github.com/Pavankumar1606",
-    codeUrl: "https://github.com/Pavankumar1606",
+    liveUrl: "https://e-commerce-application-2-sofr.onrender.com/",
+    codeUrl: "https://github.com/Pavankumar1606/Portfolio/",
   },
   {
     tag: "Real-Time · 2024",
